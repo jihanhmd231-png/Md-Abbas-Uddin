@@ -1,0 +1,6 @@
+{
+  "name": "আকিজ খাতা",
+  "description": "আকিজ বিড়ি বিক্রয় টিম (SR ও VP) এর জন্য অফলাইন-ফার্স্ট দৈনিক খাতা, স্টক, বাকি, ক্যাশ ব্যবস্থাপনা ও অনলাইন এআই সহকারী অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
